@@ -1,0 +1,21 @@
+/* header */
+
+.header-table{
+    color: #fff;
+}
+
+table{
+    width: 100%;
+    padding-top: 460px;
+    margin-bottom: 100px;
+    padding-left: 100px;
+    /* padding-right: 50px; */
+}
+
+td{
+    padding: 10px 30px;
+}
+
+td > pre{
+    font-size: 16px;
+}

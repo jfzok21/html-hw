@@ -1,0 +1,26 @@
+.buy-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    color: #fff;
+}
+
+th{
+    padding: 20px 60px;
+    font-size: 22px;
+}
+
+td{
+    padding-top: 50px;
+    padding-left: 60px;
+}
+
+.head{
+    background-color: #ccc;
+    color: #000;
+}
+
+.body{
+    background: #333;
+    border: 2px solid #555;
+}

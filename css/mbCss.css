@@ -1,0 +1,33 @@
+header{
+    padding: 100px 50px;
+}
+
+
+table{
+    margin-top: 250px;
+}
+
+.member-box{
+    overflow: hidden;
+    border-radius: 10px;
+    width: 200px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.member-td{
+    padding: 40px 20px;
+    transition: 0.3s;
+}
+
+.member-td:hover{
+    transform: scale(1.05);
+    border-radius: 0;
+}
+
+.member4{
+    width: 500px;
+    margin-top: 50px;
+}
